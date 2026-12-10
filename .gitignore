@@ -1,0 +1,14 @@
+# Environment / IDE
+.venv/
+.idea/
+.vscode/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+
+# Dataset (download from Kaggle, see README)
+data/
+
+# Trained models (large files)
+*.pt
+*.pth
